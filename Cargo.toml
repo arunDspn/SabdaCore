@@ -1,0 +1,8 @@
+[package]
+name = "sabda_core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rustfft = "6.1.0"
+num-complex = "0.4.4"
